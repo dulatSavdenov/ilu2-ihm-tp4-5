@@ -1,10 +1,10 @@
 # UPS - Licence Info - ILU2
 
-### NOM :
-### Prénom :
+### NOM : Savdenov
+### Prénom : Dulat
 ### Groupe de TP :
 - [ ] A11
-- [ ] A12
+- [x] A12
 - [ ] B11
 - [ ] B12
 
